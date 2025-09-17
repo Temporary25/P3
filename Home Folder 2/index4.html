@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+
+<head>
+
+</head>
+
+<body>
+
+<script>
+  let year = prompt("Ваш рік: ", "");
+  let trueChecker = false;
+
+  if ( ((year / 400) % 1 === 0) || ((year / 4) % 1 === 0))
+  {
+    trueChecker = true;
+  }
+  if ( ((year / 100) % 1 === 0) )
+  {
+    trueChecker = false;
+  }
+
+  if (trueChecker === true)
+  {
+    alert("Високосний");
+  }
+
+
+</script>
+
+</body>
+
+</html>

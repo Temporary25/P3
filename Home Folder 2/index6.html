@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+
+<head>
+
+</head>
+
+<body>
+
+<script>
+  let convertTo = prompt("Конвертувати з USD у(0 - EUR, 1 - UAH, 2 - AZN): ", "");
+  let dollarsAmount = prompt("Кількість доларів: ", "");
+
+  switch (convertTo) {
+    case "0":
+      alert(dollarsAmount * 0.842075);
+      break;
+    case "1":
+      alert(dollarsAmount * 41.17174);
+      break;
+    case "2":
+      alert(dollarsAmount * 1.7);
+      break;
+  }
+
+
+
+</script>
+
+</body>
+
+</html>
