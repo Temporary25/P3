@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+
+<head>
+
+</head>
+
+<body>
+
+<script>
+  let purchaseCost = prompt("Сума покупки: ", "");
+  let saleNumber = 1;
+
+  if (purchaseCost > 199 && purchaseCost < 300)
+  {
+    saleNumber = 0.97;
+  }
+  else if (purchaseCost > 299 && purchaseCost < 500)
+  {
+    saleNumber = 0.95;
+  }
+  else if (purchaseCost > 499)
+  {
+    saleNumber = 0.93;
+  }
+
+  alert("Сума після знижки = " + purchaseCost * saleNumber);
+
+</script>
+
+</body>
+
+</html>
